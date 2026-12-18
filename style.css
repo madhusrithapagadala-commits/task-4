@@ -1,0 +1,35 @@
+body {
+    margin: 0;
+    border: 5px solid #555;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 33%;
+    margin-left: 25%;
+    margin-top: 10%;
+    margin-bottom: 10%;
+    margin-right: 25%;
+    height:25%;
+
+}
+
+img {
+    width: 150%;
+    display: block;
+    margin: 0;
+}
+
+button {
+    width: 150%;
+    display: block;
+    padding: 20px;
+    margin: 0;
+    border: none;
+    background-color:rgb(171, 85, 139);
+    font-size: 20px;
+    font-family: sans-serif;
+    cursor: pointer;
+    box-sizing: border-box;
+    color: white;
+}
