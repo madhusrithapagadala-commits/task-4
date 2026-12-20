@@ -18,7 +18,7 @@ CSS Properties Used
 - "justify-content: center" – Centers content horizontally.
 - "align-items: center" – Centers content vertically.
 - "linear-gradient()" – Adds a gradient background to the button.
-- "overflow: hidden" – Prevents scrolling.
+- "box-sizing is used to fit the content in the box"
 
 Features
 
