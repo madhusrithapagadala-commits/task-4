@@ -1,56 +1,37 @@
-Task 4 - Image and Button Styling
+Task 4 - Image and Button Layout
 
 Description
 
-This project is created using HTML and CSS. It displays an image with a coloured button below it.
+This project displays an image and a button in the center of the webpage using HTML and CSS.
 
 Technologies Used
 
-- HTML5
-- CSS3
-
-HTML Tags Used
-
-- "html" - Defines the HTML document.
-- "head" - Contains page information.
-- "title" - Sets the webpage title.
-- "link" - Connects the CSS file.
-- "body" - Contains webpage content.
-- "div" - Groups the image and button.
-- "img" - Displays the image.
-- "button" - Creates a clickable button.
+- HTML
+- CSS
 
 CSS Properties Used
 
-- "width" - Sets the element width.
-- "height" - Sets the element height.
-- "margin" - Adds space around elements.
-- "padding" - Adds space inside the button.
-- "display" - Controls element layout.
-- "border" - Adds a border.
-- "background-color" - Changes the button background colour.
-- "font-size" - Changes text size.
-- "font-family" - Changes the font style.
-- "color" - Changes text colour.
-- "cursor" - Changes the mouse pointer.
-- "box-sizing" - Controls element sizing.
+- "margin" – Adds spacing around the container.
+- "vw" – Sets horizontal spacing based on viewport width.
+- "vh" – Sets vertical spacing based on viewport height.
+- "display: flex" – Aligns the content in the center.
+- "justify-content: center" – Centers content horizontally.
+- "align-items: center" – Centers content vertically.
+- "linear-gradient()" – Adds a gradient background to the button.
+- "overflow: hidden" – Prevents scrolling.
+
+Features
+
+- Image displayed on the webpage.
+- Button displayed below the image.
+- Image and button aligned in the center.
+- Gradient button background.
+- Responsive spacing using viewport units.
+- Page fits within the viewport.
 
 Project Files
 
-- "index.html" - HTML structure.
-- "style.css" - CSS styling.
-- "image.jpg" - Image used in the webpage.
-
-Output
-
-A centered image with a coloured button displayed below it.
-
-How to Run
-
-1. Open the project folder in VS Code.
-2. Open "index.html".
-3. Run using Live Server.
-
-Author
-
-Created as part of HTML and CSS practice.
+- "index.html" – Contains the HTML structure.
+- "style.css" – Contains the CSS styling.
+- "image.jpg" – Image used in the project.
+- "README.md" – Project documentation.
